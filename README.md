@@ -108,11 +108,12 @@ Sandboxの実装は`Project/main.cpp`と`Project/Src`にあります。
 
 ## 現在のサンプル
 
-Sandboxの起動時には `LevelEditorDemoScene` が開きます。`Level1.json` の3D配置とUIを読み込み、テクスチャ付きの箱を2つ表示します。
+Sandboxの `LevelPlayer` は、起動時に `Level1.json` の3D配置とUIを読み込みます。Level Editorの `Play` で起動した場合は、指定されたレベルから始まります。サンプルの切り替えは、各レベルに配置した `BattleManager` のNativeScriptが担当します。
 
 - `矢印キー` でカメラを回転
 - `Q` / `E` でカメラ距離を変更
 - `1` で3D配置、`2` で2Dスプライトのピボット確認に切り替え
+- `3` でNativeScriptの衝突イベントのサンプルに切り替え
 - `R` でレベルを再読み込み
 
 2Dサンプルは `Project/Assets/LevelDatas/World/Level2DWorld.json` にあります。黄色い点が各スプライトのピボット位置です。

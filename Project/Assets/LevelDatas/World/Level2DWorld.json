@@ -3,6 +3,12 @@
   "Version": 1,
   "Objects": [
     {
+      "Id": "BattleManager",
+      "Components": [
+        { "Type": "NativeScript", "ScriptId": "BattleManager" }
+      ]
+    },
+    {
       "Id": "CenterPivot",
       "Name": "Center pivot",
       "Components": [

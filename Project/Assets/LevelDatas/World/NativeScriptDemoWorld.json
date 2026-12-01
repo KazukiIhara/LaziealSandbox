@@ -1,0 +1,205 @@
+{
+  "Objects": [
+    {
+      "Components": [
+        {
+          "ScriptId": "BattleManager",
+          "Type": "NativeScript"
+        }
+      ],
+      "Enabled": true,
+      "Id": "BattleManager",
+      "Name": ""
+    },
+    {
+      "Components": [
+        {
+          "Tags": [
+            "Slime",
+            "ScriptSensor"
+          ],
+          "Type": "ColliderWorld"
+        }
+      ],
+      "Enabled": true,
+      "Id": "ScriptCollision",
+      "Name": "Script demo collision"
+    },
+    {
+      "Components": [
+        {
+          "Position": [
+            0.0,
+            -0.4000000059604645,
+            0.0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Type": "Transform3D"
+        },
+        {
+          "Color": [
+            0.41999998688697815,
+            0.5600000023841858,
+            0.800000011920929,
+            1.0
+          ],
+          "Shape": "Box",
+          "Size": [
+            1.2000000476837158,
+            0.11999999731779099,
+            4.0
+          ],
+          "Type": "PrimitiveRenderer3D"
+        },
+        {
+          "CenterOffset": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "Shape": "Box",
+          "Size": [
+            1.2000000476837158,
+            2.0,
+            4.0
+          ],
+          "Tag": "ScriptSensor",
+          "TargetTags": [],
+          "Type": "Collider3D",
+          "World": "ScriptCollision"
+        }
+      ],
+      "Enabled": true,
+      "Id": "ScriptSensor",
+      "Name": "Color change sensor"
+    },
+    {
+      "Components": [
+        {
+          "Position": [
+            -3.0,
+            0.05000000074505806,
+            -0.800000011920929
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Type": "Transform3D"
+        },
+        {
+          "Color": [
+            0.3499999940395355,
+            0.8999999761581421,
+            0.46000000834465027,
+            1.0
+          ],
+          "Radius": 0.47999998927116394,
+          "Shape": "Sphere",
+          "Type": "PrimitiveRenderer3D"
+        },
+        {
+          "CenterOffset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Radius": 0.47999998927116394,
+          "Shape": "Sphere",
+          "Tag": "Slime",
+          "TargetTags": [
+            "ScriptSensor"
+          ],
+          "Type": "Collider3D",
+          "World": "ScriptCollision"
+        },
+        {
+          "ScriptId": "SlimeAI",
+          "Type": "NativeScript"
+        }
+      ],
+      "Enabled": true,
+      "Id": "Enemy01",
+      "Name": "Left slime"
+    },
+    {
+      "Components": [
+        {
+          "Position": [
+            4.0,
+            0.05000000074505806,
+            0.800000011920929
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Type": "Transform3D"
+        },
+        {
+          "Color": [
+            0.3499999940395355,
+            0.699999988079071,
+            0.949999988079071,
+            1.0
+          ],
+          "Radius": 0.47999998927116394,
+          "Shape": "Sphere",
+          "Type": "PrimitiveRenderer3D"
+        },
+        {
+          "CenterOffset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Radius": 0.47999998927116394,
+          "Shape": "Sphere",
+          "Tag": "Slime",
+          "TargetTags": [
+            "ScriptSensor"
+          ],
+          "Type": "Collider3D",
+          "World": "ScriptCollision"
+        },
+        {
+          "ScriptId": "SlimeAI",
+          "Type": "NativeScript"
+        }
+      ],
+      "Enabled": true,
+      "Id": "Enemy02",
+      "Name": "Right slime"
+    }
+  ],
+  "ScriptIds": [
+    "BattleManager",
+    "SlimeAI"
+  ],
+  "Type": "WorldLayout",
+  "Version": 2
+}

@@ -1,15 +1,17 @@
 #include <LGF/LGF.h>
 
-#include "Scene/LevelEditorDemoScene.h"
+#include "Scripts/BattleManager.h"
+#include "Scripts/SlimeAI.h"
 
 using namespace LGF;
 
 void Main() {
-	// LevelEditorで扱うレベルデータの確認用シーンを起動します。
-	LevelEditorDemoScene scene;
+	RegisterNativeScript<SlimeAI>("SlimeAI");
+	RegisterNativeScript<BattleManager>("BattleManager");
 
+	LevelPlayer player("Level1.json");
 	while (System::Update()) {
-		scene.Update();
-		scene.Draw();
+		player.Update();
+		player.Draw();
 	}
 }

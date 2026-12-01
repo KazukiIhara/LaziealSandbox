@@ -3,6 +3,12 @@
   "Version": 1,
   "Objects": [
     {
+      "Id": "BattleManager",
+      "Components": [
+        { "Type": "NativeScript", "ScriptId": "BattleManager" }
+      ]
+    },
+    {
       "Id": "Box01",
       "Name": "Left box",
       "Components": [

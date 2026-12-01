@@ -168,4 +168,6 @@ defineLevelEditor(
     runtimeDirectory,
     projectDirectory,
     "../../generated/outputs/%{cfg.buildcfg}/%{cfg.platform}",
-    projectDirectory .. "/Assets/LevelDatas")
+    projectDirectory .. "/Assets/LevelDatas",
+    projectDirectory .. "/LaziealSandbox.vcxproj",
+    path.getabsolute("../../generated/outputs/Debug/x64/LaziealSandbox.exe"))
