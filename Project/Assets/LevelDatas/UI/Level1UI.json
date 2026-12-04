@@ -13,8 +13,8 @@
       "Parent": "MainCanvas",
       "Position": [-16, 16],
       "Size": [240, 112],
-      "Anchor": [1, 0],
-      "Pivot": [1, 0]
+      "ParentAnchor": [1, 0],
+      "SelfAnchor": [1, 0]
     },
     {
       "Id": "LevelImage",

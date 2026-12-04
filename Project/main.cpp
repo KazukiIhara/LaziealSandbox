@@ -10,6 +10,7 @@ void Main() {
 	RegisterNativeScript<BattleManager>("BattleManager");
 
 	LevelPlayer player("Level1.json");
+
 	while (System::Update()) {
 		player.Update();
 		player.Draw();

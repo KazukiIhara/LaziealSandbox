@@ -1,0 +1,140 @@
+{
+  "Objects": [
+    {
+      "Components": [
+        {
+          "Position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Type": "Transform3D"
+        },
+        {
+          "Elements": [
+            {
+              "Color": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "Enabled": true,
+              "Id": "Canvas",
+              "Parent": "",
+              "ParentAnchor": [
+                0.0,
+                0.0
+              ],
+              "Position": [
+                0.0,
+                0.0
+              ],
+              "SelfAnchor": [
+                0.0,
+                0.0
+              ],
+              "Size": [
+                0.0,
+                0.0
+              ],
+              "Text": "",
+              "Texture": "",
+              "Type": "Canvas",
+              "Visible": true
+            },
+            {
+              "Color": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "Enabled": true,
+              "Id": "Label",
+              "Parent": "Canvas",
+              "ParentAnchor": [
+                0.0,
+                0.0
+              ],
+              "Position": [
+                96.86958312988281,
+                75.13043212890625
+              ],
+              "SelfAnchor": [
+                0.0,
+                0.0
+              ],
+              "Size": [
+                144.0,
+                52.0
+              ],
+              "Text": "ばやかろー",
+              "Texture": "",
+              "Type": "Label",
+              "Visible": true
+            }
+          ],
+          "Size": [
+            640.0,
+            360.0
+          ],
+          "Type": "UILayout"
+        }
+      ],
+      "Enabled": true,
+      "Id": "a",
+      "Name": "GameObject"
+    },
+    {
+      "Components": [
+        {
+          "Position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Type": "Transform3D"
+        },
+        {
+          "Model": "../Models/Duck/Duck.glb",
+          "Type": "ModelRenderer"
+        },
+        {
+          "ScriptId": "Duck",
+          "Type": "NativeScript"
+        }
+      ],
+      "Enabled": true,
+      "Id": "GameObject",
+      "Name": "GameObject"
+    }
+  ],
+  "ScriptIds": [
+    "Duck"
+  ],
+  "Type": "WorldLayout",
+  "Version": 2
+}

@@ -177,7 +177,7 @@ void ShowcaseScene::InitializeUI() {
 		.transform = {
 			.position = { 18.0f, -150.0f },
 			.size = { 360.0f, 132.0f },
-			.anchor = { 0.0f, 1.0f },
+			.parentAnchor = { 0.0f, 1.0f },
 		},
 		.color = { 0.025f, 0.04f, 0.075f, 0.88f },
 	});
@@ -210,15 +210,15 @@ void ShowcaseScene::InitializeUI() {
 		.textAnchor = {},
 	});
 
-	// anchorはCanvas上の基準位置、pivotはボタン自身の基準位置です。
+	// parentAnchorはCanvas上の基準位置、selfAnchorはボタン自身の基準位置です。
 	spawnButton_ = uiWorld_.AddButton({
 		.element = { .parent = screenCanvas_ },
 		.text = "Spawn physics ball",
 		.transform = {
 			.position = { -24.0f, -104.0f },
 			.size = { 210.0f, 38.0f },
-			.anchor = { 1.0f, 1.0f },
-			.pivot = { 1.0f, 1.0f },
+			.parentAnchor = { 1.0f, 1.0f },
+			.selfAnchor = { 1.0f, 1.0f },
 		},
 		.font = uiFont_,
 		.shortcutCommand = kSpawnCommand,
@@ -230,8 +230,8 @@ void ShowcaseScene::InitializeUI() {
 		.transform = {
 			.position = { -24.0f, -58.0f },
 			.size = { 210.0f, 38.0f },
-			.anchor = { 1.0f, 1.0f },
-			.pivot = { 1.0f, 1.0f },
+			.parentAnchor = { 1.0f, 1.0f },
+			.selfAnchor = { 1.0f, 1.0f },
 		},
 		.font = uiFont_,
 		.shortcutCommand = kEffectCommand,
