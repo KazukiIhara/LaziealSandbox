@@ -81,7 +81,7 @@ generated/outputs/<Configuration>/x64
 
 `Project/Assets/LevelDatas` の直下にレベル、`World` に2D・3D・画面UIの配置ファイルを置きます。サンプルの `Level1.json` は `World/Level1World.json` を参照します。
 
-`Level Preview` では参照先のワールドを選び、`Game size` を変えて3D・2D・画面UIの重なりを確認できます。`Open in World Edit` で参照先を開き、GameObjectの `Edit UI` で画面UIを編集できます。`Test buttons` でボタンの反応を確認できます。
+`Level Preview` では `Add World...` で複数のワールドを追加でき、`Up` と `Down` で順序を変更できます。たとえばステージの後ろに共通HUDのワールドを追加すると、HUDがステージに重なります。`Open in World Edit` で各参照先を開き、GameObjectの `Edit UI` で画面UIを編集できます。`Test buttons` でボタンの反応を確認できます。
 
 ワールド配置ではモデルとスプライトを追加し、`3D` / `2D` プレビューで `Move`、`Rotate`、`Scale` を切り替えて編集できます。3Dプレビューは右ドラッグで回転、ホイールでズームできます。既存の配置サンプルを保存してSandboxで `R` を押すと、変更を読み込み直します。
 
