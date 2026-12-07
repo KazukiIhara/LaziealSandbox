@@ -1,6 +1,5 @@
 {
   "Type": "Level",
-  "UI": "",
   "Version": 1,
   "World": "World/NativeScriptDemoWorld.json"
 }

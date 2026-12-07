@@ -13,7 +13,7 @@ Gitと、C++のデスクトップ開発・Windows SDK・C++ CMakeツールを含
 1. `git clone --recursive <repository-url>` で対象のリポジトリをクローンします。
 2. クローン先のルートでターミナルを開き、`.\Setup.bat` を実行します。submoduleとEffekseerを準備して、利用可能なVisual Studio向けのソリューションを生成します。バージョンを指定する場合は `.\Setup.bat vs2022` または `.\Setup.bat vs2026` を実行します。
 3. バッチに表示された `Project/LaziealSandbox.slnx` または `Project/LaziealSandbox.sln` を開き、`Develop | x64` で `LaziealSandbox` を起動します。
-4. 同じソリューションで `LaziealLevelEditor` を起動し、`Level Preview` から `Level1.json` を開きます。`Open in UI Edit` から、ボタンの文言などを変えて保存できます。
+4. 同じソリューションで `LaziealLevelEditor` を起動し、ツールバーの `Open...` から `Level1.json` を開きます。`Open in World Edit` でワールドを開き、`LevelUI` の `Edit UI` でボタンの文言などを変えて保存できます。
 5. `LaziealSandbox` のデモで `R` を押すと、保存した配置を読み込み直します。
 
 ## 構成
@@ -77,17 +77,17 @@ generated/outputs/<Configuration>/x64
 
 `LaziealParameterEditor.exe` はこの出力先の `ParameterEditor` フォルダに生成されます。
 
-`LaziealLevelEditor.exe` は `LevelEditor` フォルダに生成されます。起動時はトップ画面から `UI Edit`、`World Edit`、`Level Preview` を選べます。各モードで新規作成または既存のJSONを開けます。
+`LaziealLevelEditor.exe` は `LevelEditor` フォルダに生成されます。起動すると `World Edit` が空のワールドを開きます。ツールバーの `New...` から新規作成でき、`Open...` で既存のWorld・LevelのJSONを開けます。
 
-`Project/Assets/LevelDatas` の直下に統合レベル、`UI` に画面UI、`World` に2D・3Dの配置ファイルを置きます。サンプルの `Level1.json` は `UI/Level1UI.json` と `World/Level1World.json` を参照します。
+`Project/Assets/LevelDatas` の直下にレベル、`World` に2D・3D・画面UIの配置ファイルを置きます。サンプルの `Level1.json` は `World/Level1World.json` を参照します。
 
-`Level Preview` では参照先を差し替えて保存でき、ワールドと画面UIを重ねて確認できます。`Game size` でプレビュー内のゲーム画面サイズを変えられます。`Open in UI Edit` と `Open in World Edit` で参照先を個別に編集できます。UIは階層とギズモで編集でき、`Test buttons` でボタンの反応を確認できます。
+`Level Preview` では参照先のワールドを選び、`Game size` を変えて3D・2D・画面UIの重なりを確認できます。`Open in World Edit` で参照先を開き、GameObjectの `Edit UI` で画面UIを編集できます。`Test buttons` でボタンの反応を確認できます。
 
 ワールド配置ではモデルとスプライトを追加し、`3D` / `2D` プレビューで `Move`、`Rotate`、`Scale` を切り替えて編集できます。3Dプレビューは右ドラッグで回転、ホイールでズームできます。既存の配置サンプルを保存してSandboxで `R` を押すと、変更を読み込み直します。
 
-3種類のデータはいずれもJSONです。ファイルに書き込まれる `Type` は `Level`、`UILayout2D`、`WorldLayout` です。新規保存時の名前にはそれぞれ `.level.json`、`.ui.json`、`.world.json` が提案されます。
+ファイルに書き込まれる `Type` は `Level` と `WorldLayout` です。新規保存時の名前にはそれぞれ `.level.json` と `.world.json` が提案されます。
 
-ゲームでは `LGF::SetLevelData("Level1.json")` で、参照先のUIと3D配置がRuntimeのフレーム処理で描画されます。3D配置の各オブジェクトは `Transform3D` と `ModelRenderer` を組み合わせて定義できます。
+ゲームでは `LGF::SetLevelData("Level1.json")` で、参照先のWorldにあるオブジェクトと画面UIがRuntimeのフレーム処理で描画されます。3D配置の各オブジェクトは `Transform3D` と `ModelRenderer` を組み合わせて定義できます。
 
 ## 基本的な使い方
 

@@ -1,6 +1,5 @@
 {
   "Type": "Level",
   "Version": 1,
-  "UI": "",
   "World": "World/Level2DWorld.json"
 }
